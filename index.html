@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>I'm Sorry, Pallavi 💗</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;font-family:'Trebuchet MS',system-ui,sans-serif;color:#7b3658;background:linear-gradient(135deg,#ffe4ef,#fff0f6 48%,#ffd6e8);overflow-x:hidden;display:grid;place-items:center;padding:24px}.hearts{position:fixed;inset:0;pointer-events:none;overflow:hidden}.heart{position:absolute;bottom:-40px;color:#f28ab5;opacity:.55;animation:float 9s linear infinite;font-size:22px}@keyframes float{to{transform:translateY(-115vh) rotate(25deg);opacity:0}}.card{width:min(100%,470px);text-align:center;background:#ffffffd9;border:2px solid #ffc3da;border-radius:30px;padding:32px 25px;box-shadow:0 18px 55px #d8759b35;position:relative;backdrop-filter:blur(8px)}.ribbon{display:inline-block;background:#ffe0ed;color:#c45b86;border-radius:99px;padding:8px 15px;font-size:13px;letter-spacing:.4px}.bear{font-size:76px;margin:14px 0 2px;filter:drop-shadow(0 5px 4px #e9a3bd55)}h1{font-family:Georgia,serif;font-size:clamp(34px,9vw,47px);margin:8px 0;color:#c65383}p{line-height:1.7;font-size:16px}.note{background:#fff3f8;border:1px dashed #ef9cbd;border-radius:20px;padding:18px;margin:20px 0}.buttons{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:20px}button{border:0;border-radius:99px;padding:13px 22px;font-size:15px;font-weight:700;cursor:pointer;transition:.2s}button:hover{transform:translateY(-2px)}.yes{background:#e875a3;color:white;box-shadow:0 7px 16px #e875a34d}.later{background:#ffe5ef;color:#b84d79}.hidden{display:none}.reply{margin-top:20px;background:#fff0f6;border-radius:18px;padding:16px;color:#b34f7a;font-weight:700}.tiny{font-size:12px;color:#bd7894;margin-top:22px}
+</style>
+</head>
+<body>
+<div class="hearts" id="hearts"></div>
+<main class="card">
+  <div class="ribbon">A tiny apology, made with love 💌</div>
+  <div class="bear">🧸</div>
+  <h1>I'm sorry, Pallavi!</h1>
+  <p>I know I fell asleep while we were talking last night…<br>and I'm really sorry if that made you feel ignored. 🥺</p>
+  <div class="note">It wasn't intentional at all. I just got sleepy without even realising it. Talking to you matters to me, and I never want you to feel otherwise. 💗<br><br><b>Please forgive this sleepyhead?</b></div>
+  <div class="buttons">
+    <button class="yes" onclick="forgive()">Okay, forgiven 💗</button>
+    <button class="later" onclick="later()">I'm still a little mad 🙈</button>
+  </div>
+  <div id="reply" class="reply hidden"></div>
+  <div class="tiny">Made especially for Pallavi · with a little pink & lots of sorry 💕</div>
+</main>
+<script>
+const hearts=document.getElementById('hearts');
+for(let i=0;i<22;i++){let h=document.createElement('span');h.className='heart';h.textContent=['♡','♥','💕','💗'][i%4];h.style.left=Math.random()*100+'%';h.style.animationDelay=(Math.random()*9)+'s';h.style.animationDuration=(7+Math.random()*7)+'s';h.style.fontSize=(15+Math.random()*18)+'px';hearts.appendChild(h)}
+function forgive(){let r=document.getElementById('reply');r.classList.remove('hidden');r.innerHTML='YAYYY! 🥹💗 Thank you, Pallavi. I promise I’ll try not to fall asleep mid-conversation again. Sending you the biggest virtual bouquet! 💐'}
+function later(){let r=document.getElementById('reply');r.classList.remove('hidden');r.textContent='That’s okay… take your time. I’ll earn that smile back, one cute apology at a time. 🥺🌷'}
+</script>
+</body></html>
